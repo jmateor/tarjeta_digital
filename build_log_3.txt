@@ -1,0 +1,79 @@
+Running Gradle task 'assembleRelease'...                        
+lib/screens/edit_screen.dart:85:28: Error: The argument type 'int' can't be assigned to the parameter type 'Value<int>'.
+ - 'Value' is from 'package:drift/src/runtime/data_class.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/data_class.dart').
+        qrForegroundColor: _qrFg,
+                           ^
+lib/screens/edit_screen.dart:86:28: Error: The argument type 'int' can't be assigned to the parameter type 'Value<int>'.
+ - 'Value' is from 'package:drift/src/runtime/data_class.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/data_class.dart').
+        qrBackgroundColor: _qrBg,
+                           ^
+lib/screens/edit_screen.dart:87:21: Error: The argument type 'int' can't be assigned to the parameter type 'Value<int>'.
+ - 'Value' is from 'package:drift/src/runtime/data_class.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/data_class.dart').
+        themeColor: _theme,
+                    ^
+lib/screens/edit_screen.dart:94:31: Error: The argument type 'String' can't be assigned to the parameter type 'Value<String?>'.
+ - 'Value' is from 'package:drift/src/runtime/data_class.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/data_class.dart').
+        title: _titleCtl.text.trim(),
+                              ^
+lib/screens/edit_screen.dart:95:31: Error: The argument type 'String' can't be assigned to the parameter type 'Value<String?>'.
+ - 'Value' is from 'package:drift/src/runtime/data_class.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/data_class.dart').
+        phone: _phoneCtl.text.trim(),
+                              ^
+lib/screens/edit_screen.dart:96:34: Error: The argument type 'String' can't be assigned to the parameter type 'Value<String?>'.
+ - 'Value' is from 'package:drift/src/runtime/data_class.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/data_class.dart').
+        whatsapp: _whatsCtl.text.trim(),
+                                 ^
+lib/screens/edit_screen.dart:97:31: Error: The argument type 'String' can't be assigned to the parameter type 'Value<String?>'.
+ - 'Value' is from 'package:drift/src/runtime/data_class.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/data_class.dart').
+        email: _emailCtl.text.trim(),
+                              ^
+lib/screens/edit_screen.dart:98:32: Error: The argument type 'String' can't be assigned to the parameter type 'Value<String?>'.
+ - 'Value' is from 'package:drift/src/runtime/data_class.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/data_class.dart').
+        address: _addrCtl.text.trim(),
+                               ^
+lib/screens/edit_screen.dart:99:35: Error: The argument type 'String' can't be assigned to the parameter type 'Value<String?>'.
+ - 'Value' is from 'package:drift/src/runtime/data_class.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/data_class.dart').
+        website: _websiteCtl.text.trim(),
+                                  ^
+lib/screens/qr_preview_screen.dart:31:33: Error: Too few positional arguments: 1 required, 0 given.
+                  child: QrImage(
+                                ^
+/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/qr-3.0.2/lib/src/qr_image.dart:17:11: Context: Found this candidate, but the arguments don't match.
+  factory QrImage(QrCode qrCode) {
+          ^
+lib/widgets/contact_card_widget.dart:105:31: Error: Too few positional arguments: 1 required, 0 given.
+                child: QrImage(
+                              ^
+/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/qr-3.0.2/lib/src/qr_image.dart:17:11: Context: Found this candidate, but the arguments don't match.
+  factory QrImage(QrCode qrCode) {
+          ^
+lib/repository/contact_repository.dart:27:38: Error: The argument type 'int' can't be assigned to the parameter type 'Value<int>'.
+ - 'Value' is from 'package:drift/src/runtime/data_class.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/data_class.dart').
+          qrForegroundColor: contact.qrForegroundColor,
+                                     ^
+lib/repository/contact_repository.dart:28:38: Error: The argument type 'int' can't be assigned to the parameter type 'Value<int>'.
+ - 'Value' is from 'package:drift/src/runtime/data_class.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/data_class.dart').
+          qrBackgroundColor: contact.qrBackgroundColor,
+                                     ^
+lib/repository/contact_repository.dart:29:31: Error: The argument type 'int' can't be assigned to the parameter type 'Value<int>'.
+ - 'Value' is from 'package:drift/src/runtime/data_class.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/data_class.dart').
+          themeColor: contact.themeColor));
+                              ^
+Target kernel_snapshot_program failed: Exception
+
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:compileFlutterBuildRelease'.
+> Process 'command 'D:\flutter_windows_3.35.4-stable\flutter\bin\flutter.bat'' finished with non-zero exit value 1
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 17s
+Running Gradle task 'assembleRelease'...                           18,4s
+Gradle task assembleRelease failed with exit code 1

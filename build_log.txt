@@ -1,0 +1,254 @@
+Running Gradle task 'assembleRelease'...                        
+lib/db/app_database.dart:9:6: Error: Error when reading 'lib/db/app_database.g.dart': El sistema no puede encontrar el archivo especificado.
+
+part 'app_database.g.dart';
+     ^
+lib/db/app_database.dart:9:6: Error: Can't use 'lib/db/app_database.g.dart' as a part, because it has no 'part of' declaration.
+part 'app_database.g.dart';
+     ^
+lib/widgets/contact_card_widget.dart:8:9: Error: Type 'Contact' not found.
+  final Contact contact;
+        ^^^^^^^
+lib/utils/share_utils.dart:8:33: Error: Type 'GlobalKey' not found.
+Future<void> shareWidgetAsImage(GlobalKey key, String filename) async {
+                                ^^^^^^^^^
+lib/db/app_database.dart:20:27: Error: Type '_$AppDatabase' not found.
+class AppDatabase extends _$AppDatabase {
+                          ^^^^^^^^^^^^^
+lib/db/app_database.dart:26:29: Error: Type 'ContactsCompanion' not found.
+  Future<int> insertContact(ContactsCompanion c) => into(contacts).insert(c);
+                            ^^^^^^^^^^^^^^^^^
+lib/db/app_database.dart:27:15: Error: Type 'Contact' not found.
+  Future<List<Contact>> getAllContacts() => select(contacts).get();
+              ^^^^^^^
+lib/db/app_database.dart:28:10: Error: Type 'Contact' not found.
+  Stream<Contact?> watchFirstContact() => (select(contacts)..limit(1)).watchSingleOrNull();
+         ^^^^^^^
+lib/db/app_database.dart:29:24: Error: Type 'Contact' not found.
+  Future updateContact(Contact contact) => update(contacts).replace(contact);
+                       ^^^^^^^
+lib/utils/vcard_builder.dart:1:26: Error: Type 'Contact' not found.
+String buildVCardFromRow(Contact? c) {
+                         ^^^^^^^
+lib/repository/contact_repository.dart:8:10: Error: Type 'Contact' not found.
+  Stream<Contact?> watchContact() => db.watchFirstContact();
+         ^^^^^^^
+lib/repository/contact_repository.dart:10:26: Error: Type 'Contact' not found.
+  Future insertOrReplace(Contact contact) async {
+                         ^^^^^^^
+lib/providers/contact_provider.dart:8:26: Error: The method 'close' isn't defined for the type 'AppDatabase'.
+ - 'AppDatabase' is from 'package:tarjeta_digital/db/app_database.dart' ('lib/db/app_database.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'close'.
+  ref.onDispose(() => db.close());
+                         ^^^^^
+lib/providers/contact_provider.dart:19:46: Error: 'Contact' isn't a type.
+final contactStreamProvider = StreamProvider<Contact?>((ref) {
+                                             ^^^^^^^
+lib/screens/home_screen.dart:59:48: Error: Member not found: 'whatsapp'.
+                        icon: const Icon(Icons.whatsapp),
+                                               ^^^^^^^^
+lib/screens/edit_screen.dart:75:20: Error: The getter 'ContactsCompanion' isn't defined for the type '_EditScreenState'.
+ - '_EditScreenState' is from 'package:tarjeta_digital/screens/edit_screen.dart' ('lib/screens/edit_screen.dart').
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'ContactsCompanion'.
+      final comp = ContactsCompanion.insert(
+                   ^^^^^^^^^^^^^^^^^
+lib/screens/edit_screen.dart:77:16: Error: The method 'Value' isn't defined for the type '_EditScreenState'.
+ - '_EditScreenState' is from 'package:tarjeta_digital/screens/edit_screen.dart' ('lib/screens/edit_screen.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'Value'.
+        title: Value(_titleCtl.text.trim()),
+               ^^^^^
+lib/screens/edit_screen.dart:78:16: Error: The method 'Value' isn't defined for the type '_EditScreenState'.
+ - '_EditScreenState' is from 'package:tarjeta_digital/screens/edit_screen.dart' ('lib/screens/edit_screen.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'Value'.
+        phone: Value(_phoneCtl.text.trim()),
+               ^^^^^
+lib/screens/edit_screen.dart:79:19: Error: The method 'Value' isn't defined for the type '_EditScreenState'.
+ - '_EditScreenState' is from 'package:tarjeta_digital/screens/edit_screen.dart' ('lib/screens/edit_screen.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'Value'.
+        whatsapp: Value(_whatsCtl.text.trim()),
+                  ^^^^^
+lib/screens/edit_screen.dart:80:16: Error: The method 'Value' isn't defined for the type '_EditScreenState'.
+ - '_EditScreenState' is from 'package:tarjeta_digital/screens/edit_screen.dart' ('lib/screens/edit_screen.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'Value'.
+        email: Value(_emailCtl.text.trim()),
+               ^^^^^
+lib/screens/edit_screen.dart:81:18: Error: The method 'Value' isn't defined for the type '_EditScreenState'.
+ - '_EditScreenState' is from 'package:tarjeta_digital/screens/edit_screen.dart' ('lib/screens/edit_screen.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'Value'.
+        address: Value(_addrCtl.text.trim()),
+                 ^^^^^
+lib/screens/edit_screen.dart:82:18: Error: The method 'Value' isn't defined for the type '_EditScreenState'.
+ - '_EditScreenState' is from 'package:tarjeta_digital/screens/edit_screen.dart' ('lib/screens/edit_screen.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'Value'.
+        website: Value(_websiteCtl.text.trim()),
+                 ^^^^^
+lib/screens/edit_screen.dart:83:20: Error: The method 'Value' isn't defined for the type '_EditScreenState'.
+ - '_EditScreenState' is from 'package:tarjeta_digital/screens/edit_screen.dart' ('lib/screens/edit_screen.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'Value'.
+        photoPath: Value(_photoPath),
+                   ^^^^^
+lib/screens/edit_screen.dart:99:20: Error: The method 'Value' isn't defined for the type '_EditScreenState'.
+ - '_EditScreenState' is from 'package:tarjeta_digital/screens/edit_screen.dart' ('lib/screens/edit_screen.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'Value'.
+        photoPath: Value(_photoPath),
+                   ^^^^^
+lib/screens/qr_preview_screen.dart:31:33: Error: Too few positional arguments: 1 required, 0 given.
+                  child: QrImage(
+                                ^
+/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/qr-3.0.2/lib/src/qr_image.dart:17:11: Context: Found this candidate, but the arguments don't match.
+  factory QrImage(QrCode qrCode) {
+          ^
+lib/widgets/contact_card_widget.dart:8:9: Error: 'Contact' isn't a type.
+  final Contact contact;
+        ^^^^^^^
+lib/widgets/contact_card_widget.dart:81:47: Error: Member not found: 'whatsapp'.
+                  _smallAction(context, Icons.whatsapp, 'WhatsApp', () {
+                                              ^^^^^^^^
+lib/widgets/contact_card_widget.dart:105:31: Error: Too few positional arguments: 1 required, 0 given.
+                child: QrImage(
+                              ^
+/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/qr-3.0.2/lib/src/qr_image.dart:17:11: Context: Found this candidate, but the arguments don't match.
+  factory QrImage(QrCode qrCode) {
+          ^
+lib/utils/share_utils.dart:8:33: Error: 'GlobalKey' isn't a type.
+Future<void> shareWidgetAsImage(GlobalKey key, String filename) async {
+                                ^^^^^^^^^
+lib/db/app_database.dart:21:24: Error: Too many positional arguments: 0 allowed, but 1 found.
+Try removing the extra positional arguments.
+  AppDatabase() : super(_openConnection());
+                       ^
+lib/db/app_database.dart:26:29: Error: 'ContactsCompanion' isn't a type.
+  Future<int> insertContact(ContactsCompanion c) => into(contacts).insert(c);
+                            ^^^^^^^^^^^^^^^^^
+lib/db/app_database.dart:26:53: Error: The method 'into' isn't defined for the type 'AppDatabase'.
+ - 'AppDatabase' is from 'package:tarjeta_digital/db/app_database.dart' ('lib/db/app_database.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'into'.
+  Future<int> insertContact(ContactsCompanion c) => into(contacts).insert(c);
+                                                    ^^^^
+lib/db/app_database.dart:26:58: Error: The getter 'contacts' isn't defined for the type 'AppDatabase'.
+ - 'AppDatabase' is from 'package:tarjeta_digital/db/app_database.dart' ('lib/db/app_database.dart').
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'contacts'.
+  Future<int> insertContact(ContactsCompanion c) => into(contacts).insert(c);
+                                                         ^^^^^^^^
+lib/db/app_database.dart:27:45: Error: The method 'select' isn't defined for the type 'AppDatabase'.
+ - 'AppDatabase' is from 'package:tarjeta_digital/db/app_database.dart' ('lib/db/app_database.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'select'.
+  Future<List<Contact>> getAllContacts() => select(contacts).get();
+                                            ^^^^^^
+lib/db/app_database.dart:27:52: Error: The getter 'contacts' isn't defined for the type 'AppDatabase'.
+ - 'AppDatabase' is from 'package:tarjeta_digital/db/app_database.dart' ('lib/db/app_database.dart').
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'contacts'.
+  Future<List<Contact>> getAllContacts() => select(contacts).get();
+                                                   ^^^^^^^^
+lib/db/app_database.dart:28:44: Error: The method 'select' isn't defined for the type 'AppDatabase'.
+ - 'AppDatabase' is from 'package:tarjeta_digital/db/app_database.dart' ('lib/db/app_database.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'select'.
+  Stream<Contact?> watchFirstContact() => (select(contacts)..limit(1)).watchSingleOrNull();
+                                           ^^^^^^
+lib/db/app_database.dart:28:51: Error: The getter 'contacts' isn't defined for the type 'AppDatabase'.
+ - 'AppDatabase' is from 'package:tarjeta_digital/db/app_database.dart' ('lib/db/app_database.dart').
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'contacts'.
+  Stream<Contact?> watchFirstContact() => (select(contacts)..limit(1)).watchSingleOrNull();
+                                                  ^^^^^^^^
+lib/db/app_database.dart:29:24: Error: 'Contact' isn't a type.
+  Future updateContact(Contact contact) => update(contacts).replace(contact);
+                       ^^^^^^^
+lib/db/app_database.dart:29:44: Error: The method 'update' isn't defined for the type 'AppDatabase'.
+ - 'AppDatabase' is from 'package:tarjeta_digital/db/app_database.dart' ('lib/db/app_database.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'update'.
+  Future updateContact(Contact contact) => update(contacts).replace(contact);
+                                           ^^^^^^
+lib/db/app_database.dart:29:51: Error: The getter 'contacts' isn't defined for the type 'AppDatabase'.
+ - 'AppDatabase' is from 'package:tarjeta_digital/db/app_database.dart' ('lib/db/app_database.dart').
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'contacts'.
+  Future updateContact(Contact contact) => update(contacts).replace(contact);
+                                                  ^^^^^^^^
+lib/db/app_database.dart:30:36: Error: The method 'delete' isn't defined for the type 'AppDatabase'.
+ - 'AppDatabase' is from 'package:tarjeta_digital/db/app_database.dart' ('lib/db/app_database.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'delete'.
+  Future deleteContact(int id) => (delete(contacts)..where((tbl) => tbl.id.equals(id))).go();
+                                   ^^^^^^
+lib/db/app_database.dart:30:43: Error: The getter 'contacts' isn't defined for the type 'AppDatabase'.
+ - 'AppDatabase' is from 'package:tarjeta_digital/db/app_database.dart' ('lib/db/app_database.dart').
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'contacts'.
+  Future deleteContact(int id) => (delete(contacts)..where((tbl) => tbl.id.equals(id))).go();
+                                          ^^^^^^^^
+lib/utils/vcard_builder.dart:1:26: Error: 'Contact' isn't a type.
+String buildVCardFromRow(Contact? c) {
+                         ^^^^^^^
+lib/repository/contact_repository.dart:10:26: Error: 'Contact' isn't a type.
+  Future insertOrReplace(Contact contact) async {
+                         ^^^^^^^
+lib/repository/contact_repository.dart:15:30: Error: The getter 'ContactsCompanion' isn't defined for the type 'ContactRepository'.
+ - 'ContactRepository' is from 'package:tarjeta_digital/repository/contact_repository.dart' ('lib/repository/contact_repository.dart').
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'ContactsCompanion'.
+      await db.insertContact(ContactsCompanion.insert(
+                             ^^^^^^^^^^^^^^^^^
+lib/repository/contact_repository.dart:17:18: Error: The method 'Value' isn't defined for the type 'ContactRepository'.
+ - 'ContactRepository' is from 'package:tarjeta_digital/repository/contact_repository.dart' ('lib/repository/contact_repository.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'Value'.
+          title: Value(contact.title),
+                 ^^^^^
+lib/repository/contact_repository.dart:18:18: Error: The method 'Value' isn't defined for the type 'ContactRepository'.
+ - 'ContactRepository' is from 'package:tarjeta_digital/repository/contact_repository.dart' ('lib/repository/contact_repository.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'Value'.
+          phone: Value(contact.phone),
+                 ^^^^^
+lib/repository/contact_repository.dart:19:21: Error: The method 'Value' isn't defined for the type 'ContactRepository'.
+ - 'ContactRepository' is from 'package:tarjeta_digital/repository/contact_repository.dart' ('lib/repository/contact_repository.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'Value'.
+          whatsapp: Value(contact.whatsapp),
+                    ^^^^^
+lib/repository/contact_repository.dart:20:18: Error: The method 'Value' isn't defined for the type 'ContactRepository'.
+ - 'ContactRepository' is from 'package:tarjeta_digital/repository/contact_repository.dart' ('lib/repository/contact_repository.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'Value'.
+          email: Value(contact.email),
+                 ^^^^^
+lib/repository/contact_repository.dart:21:20: Error: The method 'Value' isn't defined for the type 'ContactRepository'.
+ - 'ContactRepository' is from 'package:tarjeta_digital/repository/contact_repository.dart' ('lib/repository/contact_repository.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'Value'.
+          address: Value(contact.address),
+                   ^^^^^
+lib/repository/contact_repository.dart:22:20: Error: The method 'Value' isn't defined for the type 'ContactRepository'.
+ - 'ContactRepository' is from 'package:tarjeta_digital/repository/contact_repository.dart' ('lib/repository/contact_repository.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'Value'.
+          website: Value(contact.website),
+                   ^^^^^
+lib/repository/contact_repository.dart:23:21: Error: The method 'Value' isn't defined for the type 'ContactRepository'.
+ - 'ContactRepository' is from 'package:tarjeta_digital/repository/contact_repository.dart' ('lib/repository/contact_repository.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'Value'.
+          facebook: Value(contact.facebook),
+                    ^^^^^
+lib/repository/contact_repository.dart:24:22: Error: The method 'Value' isn't defined for the type 'ContactRepository'.
+ - 'ContactRepository' is from 'package:tarjeta_digital/repository/contact_repository.dart' ('lib/repository/contact_repository.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'Value'.
+          instagram: Value(contact.instagram),
+                     ^^^^^
+lib/repository/contact_repository.dart:25:22: Error: The method 'Value' isn't defined for the type 'ContactRepository'.
+ - 'ContactRepository' is from 'package:tarjeta_digital/repository/contact_repository.dart' ('lib/repository/contact_repository.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'Value'.
+          photoPath: Value(contact.photoPath),
+                     ^^^^^
+lib/db/contact_table.dart:18:52: Error: The argument type 'Expression<DateTime>' can't be assigned to the parameter type 'Expression<int>'.
+ - 'Expression' is from 'package:drift/src/runtime/query_builder/query_builder.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/query_builder/query_builder.dart').
+ - 'DateTime' is from 'dart:core'.
+  IntColumn get updatedAt => integer().withDefault(currentDateAndTime)();
+                                                   ^
+Target kernel_snapshot_program failed: Exception
+
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:compileFlutterBuildRelease'.
+> Process 'command 'D:\flutter_windows_3.35.4-stable\flutter\bin\flutter.bat'' finished with non-zero exit value 1
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 16s
+Running Gradle task 'assembleRelease'...                           17,0s
+Gradle task assembleRelease failed with exit code 1

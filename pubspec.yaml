@@ -1,0 +1,55 @@
+name: tarjeta_digital
+description: Tarjeta digital local con vCard y QR personalizable.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management
+  flutter_riverpod: ^2.3.6
+
+  # DB - Drift (sqlite)
+  drift: ^2.17.0
+  sqlite3_flutter_libs: ^0.5.20
+  path_provider: ^2.1.2
+
+  # utils
+  url_launcher: ^6.2.12
+  qr_flutter: ^4.1.0
+  share_plus: ^7.2.0
+  image_picker: ^1.1.0
+  flutter_colorpicker: ^1.1.0
+  font_awesome_flutter: ^10.7.0
+
+  # display/load images
+  cached_network_image: ^3.2.4
+  flutter_svg: ^2.1.6
+  path: ^1.9.1
+  image_cropper: ^11.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  build_runner: ^2.4.6
+  drift_dev: ^2.17.0
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+  
+  # --- SECCIÓN IMPORTANTE AGREGADA ---
+  assets:
+    - lib/assets/images/
+
+  fonts:
+    - family: Humanst521 BT
+      fonts:
+        - asset: lib/assets/fonts/Humanist521BT.ttf
+        - asset: lib/assets/fonts/Humanst521 BT Bold.ttf
+          weight: 700

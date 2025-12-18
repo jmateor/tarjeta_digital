@@ -1,0 +1,34 @@
+Running Gradle task 'assembleRelease'...                        
+lib/repository/contact_repository.dart:16:29: Error: Can't find ')' to match '('.
+      await db.insertContact(ContactsCompanion.insert(
+                            ^
+lib/screens/edit_screen.dart:101:28: Error: The argument type 'Value<int>' can't be assigned to the parameter type 'int?'.
+ - 'Value' is from 'package:drift/src/runtime/data_class.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/data_class.dart').
+        qrForegroundColor: Value(_qrFg),
+                           ^
+lib/screens/edit_screen.dart:102:28: Error: The argument type 'Value<int>' can't be assigned to the parameter type 'int?'.
+ - 'Value' is from 'package:drift/src/runtime/data_class.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/data_class.dart').
+        qrBackgroundColor: Value(_qrBg),
+                           ^
+lib/screens/edit_screen.dart:103:21: Error: The argument type 'Value<int>' can't be assigned to the parameter type 'int?'.
+ - 'Value' is from 'package:drift/src/runtime/data_class.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/data_class.dart').
+        themeColor: Value(_theme),
+                    ^
+Target kernel_snapshot_program failed: Exception
+
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:compileFlutterBuildRelease'.
+> Process 'command 'D:\flutter_windows_3.35.4-stable\flutter\bin\flutter.bat'' finished with non-zero exit value 1
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 17s
+Running Gradle task 'assembleRelease'...                           18,6s
+Gradle task assembleRelease failed with exit code 1

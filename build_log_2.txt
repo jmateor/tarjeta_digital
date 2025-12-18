@@ -1,0 +1,444 @@
+Running Gradle task 'assembleRelease'...                        
+lib/db/app_database.g.dart:484:5: Error: This requires the experimental 'records' language feature to be enabled.
+Try passing the '--enable-experiment=records' command line option.
+    (Contact,BaseReferences<_$AppDatabase,$ContactsTable,Contact>),
+    ^
+lib/db/app_database.g.dart:514:5: Error: This requires the experimental 'records' language feature to be enabled.
+Try passing the '--enable-experiment=records' command line option.
+    (Contact,BaseReferences<_$AppDatabase,$ContactsTable,Contact>),
+    ^
+lib/utils/share_utils.dart:8:33: Error: Type 'GlobalKey' not found.
+Future<void> shareWidgetAsImage(GlobalKey key, String filename) async {
+                                ^^^^^^^^^
+lib/utils/vcard_builder.dart:1:26: Error: Type 'Contact' not found.
+String buildVCardFromRow(Contact? c) {
+                         ^^^^^^^
+lib/screens/home_screen.dart:59:48: Error: Member not found: 'whatsapp'.
+                        icon: const Icon(Icons.whatsapp),
+                                               ^^^^^^^^
+lib/screens/edit_screen.dart:77:16: Error: The method 'Value' isn't defined for the type '_EditScreenState'.
+ - '_EditScreenState' is from 'package:tarjeta_digital/screens/edit_screen.dart' ('lib/screens/edit_screen.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'Value'.
+        title: Value(_titleCtl.text.trim()),
+               ^^^^^
+lib/screens/edit_screen.dart:78:16: Error: The method 'Value' isn't defined for the type '_EditScreenState'.
+ - '_EditScreenState' is from 'package:tarjeta_digital/screens/edit_screen.dart' ('lib/screens/edit_screen.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'Value'.
+        phone: Value(_phoneCtl.text.trim()),
+               ^^^^^
+lib/screens/edit_screen.dart:79:19: Error: The method 'Value' isn't defined for the type '_EditScreenState'.
+ - '_EditScreenState' is from 'package:tarjeta_digital/screens/edit_screen.dart' ('lib/screens/edit_screen.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'Value'.
+        whatsapp: Value(_whatsCtl.text.trim()),
+                  ^^^^^
+lib/screens/edit_screen.dart:80:16: Error: The method 'Value' isn't defined for the type '_EditScreenState'.
+ - '_EditScreenState' is from 'package:tarjeta_digital/screens/edit_screen.dart' ('lib/screens/edit_screen.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'Value'.
+        email: Value(_emailCtl.text.trim()),
+               ^^^^^
+lib/screens/edit_screen.dart:81:18: Error: The method 'Value' isn't defined for the type '_EditScreenState'.
+ - '_EditScreenState' is from 'package:tarjeta_digital/screens/edit_screen.dart' ('lib/screens/edit_screen.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'Value'.
+        address: Value(_addrCtl.text.trim()),
+                 ^^^^^
+lib/screens/edit_screen.dart:82:18: Error: The method 'Value' isn't defined for the type '_EditScreenState'.
+ - '_EditScreenState' is from 'package:tarjeta_digital/screens/edit_screen.dart' ('lib/screens/edit_screen.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'Value'.
+        website: Value(_websiteCtl.text.trim()),
+                 ^^^^^
+lib/screens/edit_screen.dart:83:20: Error: The method 'Value' isn't defined for the type '_EditScreenState'.
+ - '_EditScreenState' is from 'package:tarjeta_digital/screens/edit_screen.dart' ('lib/screens/edit_screen.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'Value'.
+        photoPath: Value(_photoPath),
+                   ^^^^^
+lib/screens/edit_screen.dart:84:28: Error: The argument type 'int' can't be assigned to the parameter type 'Value<int>'.
+ - 'Value' is from 'package:drift/src/runtime/data_class.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/data_class.dart').
+        qrForegroundColor: _qrFg,
+                           ^
+lib/screens/edit_screen.dart:85:28: Error: The argument type 'int' can't be assigned to the parameter type 'Value<int>'.
+ - 'Value' is from 'package:drift/src/runtime/data_class.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/data_class.dart').
+        qrBackgroundColor: _qrBg,
+                           ^
+lib/screens/edit_screen.dart:86:21: Error: The argument type 'int' can't be assigned to the parameter type 'Value<int>'.
+ - 'Value' is from 'package:drift/src/runtime/data_class.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/data_class.dart').
+        themeColor: _theme,
+                    ^
+lib/screens/edit_screen.dart:99:20: Error: The method 'Value' isn't defined for the type '_EditScreenState'.
+ - '_EditScreenState' is from 'package:tarjeta_digital/screens/edit_screen.dart' ('lib/screens/edit_screen.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'Value'.
+        photoPath: Value(_photoPath),
+                   ^^^^^
+lib/screens/edit_screen.dart:93:31: Error: The argument type 'String' can't be assigned to the parameter type 'Value<String?>'.
+ - 'Value' is from 'package:drift/src/runtime/data_class.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/data_class.dart').
+        title: _titleCtl.text.trim(),
+                              ^
+lib/screens/edit_screen.dart:94:31: Error: The argument type 'String' can't be assigned to the parameter type 'Value<String?>'.
+ - 'Value' is from 'package:drift/src/runtime/data_class.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/data_class.dart').
+        phone: _phoneCtl.text.trim(),
+                              ^
+lib/screens/edit_screen.dart:95:34: Error: The argument type 'String' can't be assigned to the parameter type 'Value<String?>'.
+ - 'Value' is from 'package:drift/src/runtime/data_class.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/data_class.dart').
+        whatsapp: _whatsCtl.text.trim(),
+                                 ^
+lib/screens/edit_screen.dart:96:31: Error: The argument type 'String' can't be assigned to the parameter type 'Value<String?>'.
+ - 'Value' is from 'package:drift/src/runtime/data_class.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/data_class.dart').
+        email: _emailCtl.text.trim(),
+                              ^
+lib/screens/edit_screen.dart:97:32: Error: The argument type 'String' can't be assigned to the parameter type 'Value<String?>'.
+ - 'Value' is from 'package:drift/src/runtime/data_class.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/data_class.dart').
+        address: _addrCtl.text.trim(),
+                               ^
+lib/screens/edit_screen.dart:98:35: Error: The argument type 'String' can't be assigned to the parameter type 'Value<String?>'.
+ - 'Value' is from 'package:drift/src/runtime/data_class.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/data_class.dart').
+        website: _websiteCtl.text.trim(),
+                                  ^
+lib/screens/qr_preview_screen.dart:31:33: Error: Too few positional arguments: 1 required, 0 given.
+                  child: QrImage(
+                                ^
+/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/qr-3.0.2/lib/src/qr_image.dart:17:11: Context: Found this candidate, but the arguments don't match.
+  factory QrImage(QrCode qrCode) {
+          ^
+lib/widgets/contact_card_widget.dart:81:47: Error: Member not found: 'whatsapp'.
+                  _smallAction(context, Icons.whatsapp, 'WhatsApp', () {
+                                              ^^^^^^^^
+lib/widgets/contact_card_widget.dart:105:31: Error: Too few positional arguments: 1 required, 0 given.
+                child: QrImage(
+                              ^
+/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/qr-3.0.2/lib/src/qr_image.dart:17:11: Context: Found this candidate, but the arguments don't match.
+  factory QrImage(QrCode qrCode) {
+          ^
+lib/utils/share_utils.dart:8:33: Error: 'GlobalKey' isn't a type.
+Future<void> shareWidgetAsImage(GlobalKey key, String filename) async {
+                                ^^^^^^^^^
+lib/db/app_database.g.dart:246:21: Error: The argument type 'Object?' can't be assigned to the parameter type 'Expression<int>'.
+ - 'Object' is from 'dart:core'.
+ - 'Expression' is from 'package:drift/src/runtime/query_builder/query_builder.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/query_builder/query_builder.dart').
+      ColumnFilters(column));
+                    ^
+lib/db/app_database.g.dart:251:21: Error: The argument type 'Object?' can't be assigned to the parameter type 'Expression<String>'.
+ - 'Object' is from 'dart:core'.
+ - 'Expression' is from 'package:drift/src/runtime/query_builder/query_builder.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/query_builder/query_builder.dart').
+      ColumnFilters(column));
+                    ^
+lib/db/app_database.g.dart:256:21: Error: The argument type 'Object?' can't be assigned to the parameter type 'Expression<String>'.
+ - 'Object' is from 'dart:core'.
+ - 'Expression' is from 'package:drift/src/runtime/query_builder/query_builder.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/query_builder/query_builder.dart').
+      ColumnFilters(column));
+                    ^
+lib/db/app_database.g.dart:261:21: Error: The argument type 'Object?' can't be assigned to the parameter type 'Expression<String>'.
+ - 'Object' is from 'dart:core'.
+ - 'Expression' is from 'package:drift/src/runtime/query_builder/query_builder.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/query_builder/query_builder.dart').
+      ColumnFilters(column));
+                    ^
+lib/db/app_database.g.dart:266:21: Error: The argument type 'Object?' can't be assigned to the parameter type 'Expression<String>'.
+ - 'Object' is from 'dart:core'.
+ - 'Expression' is from 'package:drift/src/runtime/query_builder/query_builder.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/query_builder/query_builder.dart').
+      ColumnFilters(column));
+                    ^
+lib/db/app_database.g.dart:271:21: Error: The argument type 'Object?' can't be assigned to the parameter type 'Expression<String>'.
+ - 'Object' is from 'dart:core'.
+ - 'Expression' is from 'package:drift/src/runtime/query_builder/query_builder.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/query_builder/query_builder.dart').
+      ColumnFilters(column));
+                    ^
+lib/db/app_database.g.dart:276:21: Error: The argument type 'Object?' can't be assigned to the parameter type 'Expression<String>'.
+ - 'Object' is from 'dart:core'.
+ - 'Expression' is from 'package:drift/src/runtime/query_builder/query_builder.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/query_builder/query_builder.dart').
+      ColumnFilters(column));
+                    ^
+lib/db/app_database.g.dart:281:21: Error: The argument type 'Object?' can't be assigned to the parameter type 'Expression<String>'.
+ - 'Object' is from 'dart:core'.
+ - 'Expression' is from 'package:drift/src/runtime/query_builder/query_builder.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/query_builder/query_builder.dart').
+      ColumnFilters(column));
+                    ^
+lib/db/app_database.g.dart:286:21: Error: The argument type 'Object?' can't be assigned to the parameter type 'Expression<String>'.
+ - 'Object' is from 'dart:core'.
+ - 'Expression' is from 'package:drift/src/runtime/query_builder/query_builder.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/query_builder/query_builder.dart').
+      ColumnFilters(column));
+                    ^
+lib/db/app_database.g.dart:291:21: Error: The argument type 'Object?' can't be assigned to the parameter type 'Expression<String>'.
+ - 'Object' is from 'dart:core'.
+ - 'Expression' is from 'package:drift/src/runtime/query_builder/query_builder.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/query_builder/query_builder.dart').
+      ColumnFilters(column));
+                    ^
+lib/db/app_database.g.dart:296:21: Error: The argument type 'Object?' can't be assigned to the parameter type 'Expression<String>'.
+ - 'Object' is from 'dart:core'.
+ - 'Expression' is from 'package:drift/src/runtime/query_builder/query_builder.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/query_builder/query_builder.dart').
+      ColumnFilters(column));
+                    ^
+lib/db/app_database.g.dart:301:21: Error: The argument type 'Object?' can't be assigned to the parameter type 'Expression<int>'.
+ - 'Object' is from 'dart:core'.
+ - 'Expression' is from 'package:drift/src/runtime/query_builder/query_builder.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/query_builder/query_builder.dart').
+      ColumnFilters(column));
+                    ^
+lib/db/app_database.g.dart:306:21: Error: The argument type 'Object?' can't be assigned to the parameter type 'Expression<int>'.
+ - 'Object' is from 'dart:core'.
+ - 'Expression' is from 'package:drift/src/runtime/query_builder/query_builder.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/query_builder/query_builder.dart').
+      ColumnFilters(column));
+                    ^
+lib/db/app_database.g.dart:311:21: Error: The argument type 'Object?' can't be assigned to the parameter type 'Expression<int>'.
+ - 'Object' is from 'dart:core'.
+ - 'Expression' is from 'package:drift/src/runtime/query_builder/query_builder.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/query_builder/query_builder.dart').
+      ColumnFilters(column));
+                    ^
+lib/db/app_database.g.dart:316:21: Error: The argument type 'Object?' can't be assigned to the parameter type 'Expression<DateTime>'.
+ - 'Object' is from 'dart:core'.
+ - 'Expression' is from 'package:drift/src/runtime/query_builder/query_builder.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/query_builder/query_builder.dart').
+ - 'DateTime' is from 'dart:core'.
+      ColumnFilters(column));
+                    ^
+lib/db/app_database.g.dart:332:23: Error: The argument type 'Object?' can't be assigned to the parameter type 'Expression<int>'.
+ - 'Object' is from 'dart:core'.
+ - 'Expression' is from 'package:drift/src/runtime/query_builder/query_builder.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/query_builder/query_builder.dart').
+      ColumnOrderings(column));
+                      ^
+lib/db/app_database.g.dart:337:23: Error: The argument type 'Object?' can't be assigned to the parameter type 'Expression<String>'.
+ - 'Object' is from 'dart:core'.
+ - 'Expression' is from 'package:drift/src/runtime/query_builder/query_builder.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/query_builder/query_builder.dart').
+      ColumnOrderings(column));
+                      ^
+lib/db/app_database.g.dart:342:23: Error: The argument type 'Object?' can't be assigned to the parameter type 'Expression<String>'.
+ - 'Object' is from 'dart:core'.
+ - 'Expression' is from 'package:drift/src/runtime/query_builder/query_builder.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/query_builder/query_builder.dart').
+      ColumnOrderings(column));
+                      ^
+lib/db/app_database.g.dart:347:23: Error: The argument type 'Object?' can't be assigned to the parameter type 'Expression<String>'.
+ - 'Object' is from 'dart:core'.
+ - 'Expression' is from 'package:drift/src/runtime/query_builder/query_builder.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/query_builder/query_builder.dart').
+      ColumnOrderings(column));
+                      ^
+lib/db/app_database.g.dart:352:23: Error: The argument type 'Object?' can't be assigned to the parameter type 'Expression<String>'.
+ - 'Object' is from 'dart:core'.
+ - 'Expression' is from 'package:drift/src/runtime/query_builder/query_builder.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/query_builder/query_builder.dart').
+      ColumnOrderings(column));
+                      ^
+lib/db/app_database.g.dart:357:23: Error: The argument type 'Object?' can't be assigned to the parameter type 'Expression<String>'.
+ - 'Object' is from 'dart:core'.
+ - 'Expression' is from 'package:drift/src/runtime/query_builder/query_builder.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/query_builder/query_builder.dart').
+      ColumnOrderings(column));
+                      ^
+lib/db/app_database.g.dart:362:23: Error: The argument type 'Object?' can't be assigned to the parameter type 'Expression<String>'.
+ - 'Object' is from 'dart:core'.
+ - 'Expression' is from 'package:drift/src/runtime/query_builder/query_builder.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/query_builder/query_builder.dart').
+      ColumnOrderings(column));
+                      ^
+lib/db/app_database.g.dart:367:23: Error: The argument type 'Object?' can't be assigned to the parameter type 'Expression<String>'.
+ - 'Object' is from 'dart:core'.
+ - 'Expression' is from 'package:drift/src/runtime/query_builder/query_builder.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/query_builder/query_builder.dart').
+      ColumnOrderings(column));
+                      ^
+lib/db/app_database.g.dart:372:23: Error: The argument type 'Object?' can't be assigned to the parameter type 'Expression<String>'.
+ - 'Object' is from 'dart:core'.
+ - 'Expression' is from 'package:drift/src/runtime/query_builder/query_builder.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/query_builder/query_builder.dart').
+      ColumnOrderings(column));
+                      ^
+lib/db/app_database.g.dart:377:23: Error: The argument type 'Object?' can't be assigned to the parameter type 'Expression<String>'.
+ - 'Object' is from 'dart:core'.
+ - 'Expression' is from 'package:drift/src/runtime/query_builder/query_builder.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/query_builder/query_builder.dart').
+      ColumnOrderings(column));
+                      ^
+lib/db/app_database.g.dart:382:23: Error: The argument type 'Object?' can't be assigned to the parameter type 'Expression<String>'.
+ - 'Object' is from 'dart:core'.
+ - 'Expression' is from 'package:drift/src/runtime/query_builder/query_builder.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/query_builder/query_builder.dart').
+      ColumnOrderings(column));
+                      ^
+lib/db/app_database.g.dart:387:23: Error: The argument type 'Object?' can't be assigned to the parameter type 'Expression<int>'.
+ - 'Object' is from 'dart:core'.
+ - 'Expression' is from 'package:drift/src/runtime/query_builder/query_builder.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/query_builder/query_builder.dart').
+      ColumnOrderings(column));
+                      ^
+lib/db/app_database.g.dart:392:23: Error: The argument type 'Object?' can't be assigned to the parameter type 'Expression<int>'.
+ - 'Object' is from 'dart:core'.
+ - 'Expression' is from 'package:drift/src/runtime/query_builder/query_builder.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/query_builder/query_builder.dart').
+      ColumnOrderings(column));
+                      ^
+lib/db/app_database.g.dart:397:23: Error: The argument type 'Object?' can't be assigned to the parameter type 'Expression<int>'.
+ - 'Object' is from 'dart:core'.
+ - 'Expression' is from 'package:drift/src/runtime/query_builder/query_builder.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/query_builder/query_builder.dart').
+      ColumnOrderings(column));
+                      ^
+lib/db/app_database.g.dart:402:23: Error: The argument type 'Object?' can't be assigned to the parameter type 'Expression<DateTime>'.
+ - 'Object' is from 'dart:core'.
+ - 'Expression' is from 'package:drift/src/runtime/query_builder/query_builder.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/query_builder/query_builder.dart').
+ - 'DateTime' is from 'dart:core'.
+      ColumnOrderings(column));
+                      ^
+lib/db/app_database.g.dart:417:28: Error: A value of type 'Object?' can't be returned from a function with return type 'GeneratedColumn<int>'.
+ - 'Object' is from 'dart:core'.
+ - 'GeneratedColumn' is from 'package:drift/src/runtime/query_builder/query_builder.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/query_builder/query_builder.dart').
+      builder: (column) => column);
+                           ^
+lib/db/app_database.g.dart:421:28: Error: A value of type 'Object?' can't be returned from a function with return type 'GeneratedColumn<String>'.
+ - 'Object' is from 'dart:core'.
+ - 'GeneratedColumn' is from 'package:drift/src/runtime/query_builder/query_builder.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/query_builder/query_builder.dart').
+      builder: (column) => column);
+                           ^
+lib/db/app_database.g.dart:425:28: Error: A value of type 'Object?' can't be returned from a function with return type 'GeneratedColumn<String>'.
+ - 'Object' is from 'dart:core'.
+ - 'GeneratedColumn' is from 'package:drift/src/runtime/query_builder/query_builder.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/query_builder/query_builder.dart').
+      builder: (column) => column);
+                           ^
+lib/db/app_database.g.dart:429:28: Error: A value of type 'Object?' can't be returned from a function with return type 'GeneratedColumn<String>'.
+ - 'Object' is from 'dart:core'.
+ - 'GeneratedColumn' is from 'package:drift/src/runtime/query_builder/query_builder.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/query_builder/query_builder.dart').
+      builder: (column) => column);
+                           ^
+lib/db/app_database.g.dart:433:28: Error: A value of type 'Object?' can't be returned from a function with return type 'GeneratedColumn<String>'.
+ - 'Object' is from 'dart:core'.
+ - 'GeneratedColumn' is from 'package:drift/src/runtime/query_builder/query_builder.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/query_builder/query_builder.dart').
+      builder: (column) => column);
+                           ^
+lib/db/app_database.g.dart:437:28: Error: A value of type 'Object?' can't be returned from a function with return type 'GeneratedColumn<String>'.
+ - 'Object' is from 'dart:core'.
+ - 'GeneratedColumn' is from 'package:drift/src/runtime/query_builder/query_builder.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/query_builder/query_builder.dart').
+      builder: (column) => column);
+                           ^
+lib/db/app_database.g.dart:441:28: Error: A value of type 'Object?' can't be returned from a function with return type 'GeneratedColumn<String>'.
+ - 'Object' is from 'dart:core'.
+ - 'GeneratedColumn' is from 'package:drift/src/runtime/query_builder/query_builder.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/query_builder/query_builder.dart').
+      builder: (column) => column);
+                           ^
+lib/db/app_database.g.dart:445:28: Error: A value of type 'Object?' can't be returned from a function with return type 'GeneratedColumn<String>'.
+ - 'Object' is from 'dart:core'.
+ - 'GeneratedColumn' is from 'package:drift/src/runtime/query_builder/query_builder.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/query_builder/query_builder.dart').
+      builder: (column) => column);
+                           ^
+lib/db/app_database.g.dart:449:28: Error: A value of type 'Object?' can't be returned from a function with return type 'GeneratedColumn<String>'.
+ - 'Object' is from 'dart:core'.
+ - 'GeneratedColumn' is from 'package:drift/src/runtime/query_builder/query_builder.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/query_builder/query_builder.dart').
+      builder: (column) => column);
+                           ^
+lib/db/app_database.g.dart:453:28: Error: A value of type 'Object?' can't be returned from a function with return type 'GeneratedColumn<String>'.
+ - 'Object' is from 'dart:core'.
+ - 'GeneratedColumn' is from 'package:drift/src/runtime/query_builder/query_builder.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/query_builder/query_builder.dart').
+      builder: (column) => column);
+                           ^
+lib/db/app_database.g.dart:457:28: Error: A value of type 'Object?' can't be returned from a function with return type 'GeneratedColumn<String>'.
+ - 'Object' is from 'dart:core'.
+ - 'GeneratedColumn' is from 'package:drift/src/runtime/query_builder/query_builder.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/query_builder/query_builder.dart').
+      builder: (column) => column);
+                           ^
+lib/db/app_database.g.dart:461:28: Error: A value of type 'Object?' can't be returned from a function with return type 'GeneratedColumn<int>'.
+ - 'Object' is from 'dart:core'.
+ - 'GeneratedColumn' is from 'package:drift/src/runtime/query_builder/query_builder.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/query_builder/query_builder.dart').
+      builder: (column) => column);
+                           ^
+lib/db/app_database.g.dart:465:28: Error: A value of type 'Object?' can't be returned from a function with return type 'GeneratedColumn<int>'.
+ - 'Object' is from 'dart:core'.
+ - 'GeneratedColumn' is from 'package:drift/src/runtime/query_builder/query_builder.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/query_builder/query_builder.dart').
+      builder: (column) => column);
+                           ^
+lib/db/app_database.g.dart:469:28: Error: A value of type 'Object?' can't be returned from a function with return type 'GeneratedColumn<int>'.
+ - 'Object' is from 'dart:core'.
+ - 'GeneratedColumn' is from 'package:drift/src/runtime/query_builder/query_builder.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/query_builder/query_builder.dart').
+      builder: (column) => column);
+                           ^
+lib/db/app_database.g.dart:473:28: Error: A value of type 'Object?' can't be returned from a function with return type 'GeneratedColumn<DateTime>'.
+ - 'Object' is from 'dart:core'.
+ - 'GeneratedColumn' is from 'package:drift/src/runtime/query_builder/query_builder.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/query_builder/query_builder.dart').
+ - 'DateTime' is from 'dart:core'.
+      builder: (column) => column);
+                           ^
+lib/db/app_database.g.dart:500:22: Error: The 'records' language feature is disabled for this library.
+Try removing the package language version or setting the language version to 3.0 or higher.
+                     (e.readTable(table), BaseReferences(db, table, e))
+                     ^
+lib/db/app_database.g.dart:489:7: Error: Inferred type argument 'Null' doesn't conform to the bound 'Function' of the type variable '$CreatePrefetchHooksCallback' on 'TableManagerState'.
+ - 'Function' is from 'dart:core'.
+Try specifying type arguments explicitly so that they conform to the bounds.
+      TableManagerState(
+      ^
+/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/manager/manager.dart:49:5: Context: This is the type variable whose bound isn't conformed to.
+    $CreatePrefetchHooksCallback extends Function> {
+    ^
+lib/db/app_database.g.dart:489:7: Error: The argument type 'TableManagerState<_$AppDatabase, $ContactsTable, dynamic, $$ContactsTableFilterComposer, $$ContactsTableOrderingComposer, $$ContactsTableAnnotationComposer, ContactsCompanion Function({Value<String?> address, Value<String?> email, Value<String?> facebook, Value<int> id, Value<String?> instagram, String name, Value<String?> phone, Value<String?> photoPath, Value<int> qrBackgroundColor, Value<int> qrForegroundColor, Value<int> themeColor, Value<String?> title, Value<DateTime> updatedAt, Value<String?> website, Value<String?> whatsapp}), ContactsCompanion Function({Value<String?> address, Value<String?> email, Value<String?> facebook, Value<int> id, Value<String?> instagram, Value<String> name, Value<String?> phone, Value<String?> photoPath, Value<int> qrBackgroundColor, Value<int> qrForegroundColor, Value<int> themeColor, Value<String?> title, Value<DateTime> updatedAt, Value<String?> website, Value<String?> whatsapp}), dynamic, dynamic, Null>' can't be assigned to the parameter type 'TableManagerState<_$AppDatabase, $ContactsTable, Contact, $$ContactsTableFilterComposer, $$ContactsTableOrderingComposer, $$ContactsTableAnnotationComposer, ContactsCompanion Function({Value<String?> address, Value<String?> email, Value<String?> facebook, Value<int> id, Value<String?> instagram, String name, Value<String?> phone, Value<String?> photoPath, Value<int> qrBackgroundColor, Value<int> qrForegroundColor, Value<int> themeColor, Value<String?> title, Value<DateTime> updatedAt, Value<String?> website, Value<String?> whatsapp}), ContactsCompanion Function({Value<String?> address, Value<String?> email, Value<String?> facebook, Value<int> id, Value<String?> instagram, Value<String> name, Value<String?> phone, Value<String?> photoPath, Value<int> qrBackgroundColor, Value<int> qrForegroundColor, Value<int> themeColor, Value<String?> title, Value<DateTime> updatedAt, Value<String?> website, Value<String?> whatsapp}), invalid-type, Contact, PrefetchHooks Function()>'.
+ - 'TableManagerState' is from 'package:drift/src/runtime/manager/manager.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/manager/manager.dart').
+ - '_$AppDatabase' is from 'package:tarjeta_digital/db/app_database.dart' ('lib/db/app_database.dart').
+ - '$ContactsTable' is from 'package:tarjeta_digital/db/app_database.dart' ('lib/db/app_database.dart').
+ - '$$ContactsTableFilterComposer' is from 'package:tarjeta_digital/db/app_database.dart' ('lib/db/app_database.dart').
+ - '$$ContactsTableOrderingComposer' is from 'package:tarjeta_digital/db/app_database.dart' ('lib/db/app_database.dart').
+ - '$$ContactsTableAnnotationComposer' is from 'package:tarjeta_digital/db/app_database.dart' ('lib/db/app_database.dart').
+ - 'ContactsCompanion' is from 'package:tarjeta_digital/db/app_database.dart' ('lib/db/app_database.dart').
+ - 'Value' is from 'package:drift/src/runtime/data_class.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/data_class.dart').
+ - 'DateTime' is from 'dart:core'.
+ - 'Contact' is from 'package:tarjeta_digital/db/app_database.dart' ('lib/db/app_database.dart').
+ - 'PrefetchHooks' is from 'package:drift/src/runtime/manager/manager.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/manager/manager.dart').
+      TableManagerState(
+      ^
+lib/utils/vcard_builder.dart:1:26: Error: 'Contact' isn't a type.
+String buildVCardFromRow(Contact? c) {
+                         ^^^^^^^
+lib/repository/contact_repository.dart:17:18: Error: The method 'Value' isn't defined for the type 'ContactRepository'.
+ - 'ContactRepository' is from 'package:tarjeta_digital/repository/contact_repository.dart' ('lib/repository/contact_repository.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'Value'.
+          title: Value(contact.title),
+                 ^^^^^
+lib/repository/contact_repository.dart:18:18: Error: The method 'Value' isn't defined for the type 'ContactRepository'.
+ - 'ContactRepository' is from 'package:tarjeta_digital/repository/contact_repository.dart' ('lib/repository/contact_repository.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'Value'.
+          phone: Value(contact.phone),
+                 ^^^^^
+lib/repository/contact_repository.dart:19:21: Error: The method 'Value' isn't defined for the type 'ContactRepository'.
+ - 'ContactRepository' is from 'package:tarjeta_digital/repository/contact_repository.dart' ('lib/repository/contact_repository.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'Value'.
+          whatsapp: Value(contact.whatsapp),
+                    ^^^^^
+lib/repository/contact_repository.dart:20:18: Error: The method 'Value' isn't defined for the type 'ContactRepository'.
+ - 'ContactRepository' is from 'package:tarjeta_digital/repository/contact_repository.dart' ('lib/repository/contact_repository.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'Value'.
+          email: Value(contact.email),
+                 ^^^^^
+lib/repository/contact_repository.dart:21:20: Error: The method 'Value' isn't defined for the type 'ContactRepository'.
+ - 'ContactRepository' is from 'package:tarjeta_digital/repository/contact_repository.dart' ('lib/repository/contact_repository.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'Value'.
+          address: Value(contact.address),
+                   ^^^^^
+lib/repository/contact_repository.dart:22:20: Error: The method 'Value' isn't defined for the type 'ContactRepository'.
+ - 'ContactRepository' is from 'package:tarjeta_digital/repository/contact_repository.dart' ('lib/repository/contact_repository.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'Value'.
+          website: Value(contact.website),
+                   ^^^^^
+lib/repository/contact_repository.dart:23:21: Error: The method 'Value' isn't defined for the type 'ContactRepository'.
+ - 'ContactRepository' is from 'package:tarjeta_digital/repository/contact_repository.dart' ('lib/repository/contact_repository.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'Value'.
+          facebook: Value(contact.facebook),
+                    ^^^^^
+lib/repository/contact_repository.dart:24:22: Error: The method 'Value' isn't defined for the type 'ContactRepository'.
+ - 'ContactRepository' is from 'package:tarjeta_digital/repository/contact_repository.dart' ('lib/repository/contact_repository.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'Value'.
+          instagram: Value(contact.instagram),
+                     ^^^^^
+lib/repository/contact_repository.dart:25:22: Error: The method 'Value' isn't defined for the type 'ContactRepository'.
+ - 'ContactRepository' is from 'package:tarjeta_digital/repository/contact_repository.dart' ('lib/repository/contact_repository.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'Value'.
+          photoPath: Value(contact.photoPath),
+                     ^^^^^
+lib/repository/contact_repository.dart:26:38: Error: The argument type 'int' can't be assigned to the parameter type 'Value<int>'.
+ - 'Value' is from 'package:drift/src/runtime/data_class.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/data_class.dart').
+          qrForegroundColor: contact.qrForegroundColor,
+                                     ^
+lib/repository/contact_repository.dart:27:38: Error: The argument type 'int' can't be assigned to the parameter type 'Value<int>'.
+ - 'Value' is from 'package:drift/src/runtime/data_class.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/data_class.dart').
+          qrBackgroundColor: contact.qrBackgroundColor,
+                                     ^
+lib/repository/contact_repository.dart:28:31: Error: The argument type 'int' can't be assigned to the parameter type 'Value<int>'.
+ - 'Value' is from 'package:drift/src/runtime/data_class.dart' ('/C:/Users/chich/AppData/Local/Pub/Cache/hosted/pub.dev/drift-2.30.0/lib/src/runtime/data_class.dart').
+          themeColor: contact.themeColor));
+                              ^
+Target kernel_snapshot_program failed: Exception
+
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:compileFlutterBuildRelease'.
+> Process 'command 'D:\flutter_windows_3.35.4-stable\flutter\bin\flutter.bat'' finished with non-zero exit value 1
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 15s
+Running Gradle task 'assembleRelease'...                           16,5s
+Gradle task assembleRelease failed with exit code 1
